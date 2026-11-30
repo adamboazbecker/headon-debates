@@ -1,0 +1,509 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>HeadOn Debates</title>
+<meta name="description" content="Long-form debate on Israel and Palestine between leading voices. Studios in Tel Aviv and New York.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0A0A0A">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Crect width=%2764%27 height=%2764%27 rx=%2712%27 fill=%27%230A0A0A%27/%3E%3Ctext x=%2732%27 y=%2744%27 text-anchor=%27middle%27 font-family=%27Georgia,serif%27 font-size=%2738%27 fill=%27%23D9B26A%27%3EH%3C/text%3E%3C/svg%3E">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://debates.headon.ai/">
+<link rel="canonical" href="https://debates.headon.ai/">
+<meta property="og:title" content="HeadOn Debates">
+<meta property="og:description" content="Long-form debate on Israel and Palestine between leading voices. Studios in Tel Aviv and New York.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&display=swap">
+<style>
+:root{
+--bg:#0A0A0A; --bg-2:#111111; --bg-3:#171717; --ink:#F3EFE7; --body:#BDB7AC; --muted:#8A857C; --soft:#5E5A54;
+--line:rgba(243,239,231,.10); --line-2:rgba(243,239,231,.20);
+--gold:#D9B26A; --gold-2:#B8924C;
+--f-sans:"Inter",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;
+--f-serif:"Cormorant Garamond","Times New Roman",Times,serif;
+color-scheme:dark;
+}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.wall-row{animation:none}}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--f-sans);font-weight:400;font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--gold);outline-offset:4px}
+h1,h2,h3,p{margin:0}
+h1,h2,h3{font-family:var(--f-serif);font-weight:400;letter-spacing:-.01em;text-wrap:balance}
+.wrap{max-width:1240px;margin:0 auto;padding-left:max(24px,env(safe-area-inset-left,0px));padding-right:max(24px,env(safe-area-inset-right,0px))}
+.eyebrow{font-size:12px;font-weight:500;letter-spacing:.24em;text-transform:uppercase;color:var(--gold)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:16px 28px;font-size:13px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;text-decoration:none;border:1px solid transparent;transition:background .2s ease,color .2s ease,border-color .2s ease;white-space:nowrap}
+.btn.solid{background:var(--ink);color:var(--bg)}
+.btn.solid:hover{background:var(--gold)}
+.btn.line{border-color:var(--line-2);color:var(--ink)}
+.btn.line:hover{border-color:var(--ink)}
+section[id]{scroll-margin-top:80px}
+
+/* top bar */
+.top{position:fixed;inset:0 0 auto;z-index:30;transition:background .3s ease,border-color .3s ease;border-bottom:1px solid transparent}
+.top.solid{background:rgba(10,10,10,.88);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);border-color:var(--line)}
+.top .wrap{display:flex;align-items:center;gap:24px;height:72px}
+.brand{font-family:var(--f-serif);font-size:24px;letter-spacing:.01em;text-decoration:none;white-space:nowrap}
+.brand i{color:var(--gold)}
+.nav{flex:1;display:flex;justify-content:center;gap:34px}
+.nav a{font-size:12px;font-weight:500;letter-spacing:.18em;text-transform:uppercase;text-decoration:none;color:var(--body)}
+.nav a:hover,.nav a[aria-current="true"]{color:var(--ink)}
+.top .btn{padding:11px 20px;font-size:11.5px}
+
+/* hero */
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;overflow:hidden;isolation:isolate;padding:140px 0 72px}
+.hero-wall{position:absolute;inset:-2% 0;z-index:-2;display:flex;flex-direction:column;gap:3px;opacity:.55;overflow:hidden}
+.wall-row{flex:1;min-height:0;display:flex;gap:3px;width:max-content;animation:pan var(--dur,160s) linear infinite;will-change:transform}
+.wall-row:nth-child(even){animation-direction:reverse}
+.wall-row .face{height:100%;aspect-ratio:4/5;flex:none}
+@keyframes pan{from{transform:translate3d(0,0,0)}to{transform:translate3d(-50%,0,0)}}
+.hero .wrap{position:relative;z-index:1}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(10,10,10,.55) 0%,rgba(10,10,10,.35) 35%,rgba(10,10,10,.9) 72%,var(--bg) 100%),radial-gradient(80% 60% at 20% 80%,rgba(10,10,10,.85),transparent 70%)}
+.hero h1{font-size:clamp(52px,8.4vw,128px);line-height:.92;letter-spacing:-.02em;margin-top:22px;max-width:11em}
+.hero h1 em{font-style:italic;color:var(--gold)}
+.hero .lede{font-size:clamp(17px,1.5vw,20px);font-weight:300;color:var(--body);max-width:36em;margin-top:26px}
+.hero .ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:36px}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-top:64px;border-top:1px solid var(--line)}
+.stats div{padding:22px 24px 0 0}
+.stats b{display:block;font-family:var(--f-serif);font-weight:400;font-size:clamp(34px,3.6vw,52px);line-height:1;color:var(--ink)}
+.stats span{display:block;margin-top:8px;font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+
+/* portraits (placeholder until real photos land) */
+.face{position:relative;overflow:hidden;background:#1A1A1A;aspect-ratio:4/5}
+.face img{width:100%;height:100%;object-fit:cover;object-position:50% 25%;display:block;filter:grayscale(1) contrast(1.05);transition:filter .6s ease,transform .8s ease}
+.face .ph{position:absolute;inset:0;display:grid;place-items:center;font-family:var(--f-serif);font-size:clamp(22px,3vw,40px);color:rgba(243,239,231,.22);background:radial-gradient(70% 60% at 50% 35%,#2A2A2A,#141414)}
+.face .ph::before{content:"";position:absolute;left:50%;top:30%;width:34%;aspect-ratio:1;border-radius:50%;transform:translate(-50%,-50%);background:#232323}
+.face .ph::after{content:"";position:absolute;left:50%;bottom:-18%;width:78%;aspect-ratio:1;border-radius:50%;transform:translateX(-50%);background:#202020}
+.face .ph span{position:relative;z-index:1}
+
+/* sections */
+.sec{padding-top:120px}
+.sec-head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px 64px;align-items:end;margin-bottom:56px}
+.sec-head h2{font-size:clamp(40px,5vw,72px);line-height:1;margin-top:18px}
+.sec-head h2 em{font-style:italic;color:var(--gold)}
+.sec-head p{color:var(--body);font-size:17px;font-weight:300;max-width:32em}
+
+/* guests */
+.guests{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:3px}
+.g{position:relative;display:block;text-decoration:none;transition:transform .7s cubic-bezier(.2,.8,.2,1),box-shadow .7s ease}
+.g.lit{z-index:2;transform:scale(1.12);box-shadow:0 24px 50px -14px rgba(0,0,0,.95),0 0 0 1px rgba(243,239,231,.16)}
+.g.lit img{filter:none}
+.g.lit .cap{opacity:1;transform:none}
+.g .cap{position:absolute;left:0;right:0;bottom:0;padding:40px 14px 14px;background:linear-gradient(180deg,transparent,rgba(0,0,0,.85));opacity:0;transform:translateY(6px);transition:opacity .3s ease,transform .3s ease}
+.g .cap b{display:block;font-family:var(--f-serif);font-weight:500;font-size:20px;line-height:1.1}
+.g .cap small{display:block;font-size:12px;color:var(--body);margin-top:4px;line-height:1.35}
+.g:hover .cap,.g:focus-visible .cap{opacity:1;transform:none}
+.g:hover{z-index:2}
+.g:hover img{filter:none;transform:scale(1.03)}
+.guests-foot{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;padding:28px 0;border-bottom:1px solid var(--line)}
+.guests-foot p{color:var(--muted);font-size:14px;letter-spacing:.04em}
+.names{columns:5 180px;column-gap:40px;margin-top:40px}
+.names li{break-inside:avoid;padding:9px 0;border-top:1px solid var(--line)}
+.names a{font-family:var(--f-serif);font-size:19px;line-height:1.2;color:var(--ink);text-decoration:none}
+.names a:hover{color:var(--gold)}
+.names ul{list-style:none;margin:0;padding:0}
+
+/* featured conversations */
+.convos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.cv{display:flex;flex-direction:column;gap:18px;text-decoration:none}
+.cv-pair{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:3px}
+.cv-pair .face{aspect-ratio:3/4}
+.cv-play{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:58px;height:58px;border-radius:50%;background:rgba(10,10,10,.7);border:1px solid var(--line-2);display:grid;place-items:center;transition:background .2s ease}
+.cv-play svg{width:18px;height:18px;fill:var(--ink);margin-left:3px}
+.cv:hover .cv-play{background:var(--gold)}
+.cv:hover .cv-play svg{fill:var(--bg)}
+.cv:hover img{filter:none}
+.cv-meta{font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+.cv h3{font-size:28px;line-height:1.1}
+.cv p{color:var(--body);font-weight:300;font-size:15px}
+
+/* studios */
+.studios{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.studio{position:relative;overflow:hidden;isolation:isolate;min-height:520px;display:flex;flex-direction:column;justify-content:flex-end;padding:36px;border:1px solid var(--line)}
+.studio .bgimg{position:absolute;inset:0;z-index:-2;background:var(--img,none) var(--pos,center)/cover no-repeat,radial-gradient(80% 70% at 70% 20%,var(--tint),transparent 70%),#121212;transition:transform 1.2s cubic-bezier(.2,.8,.2,1)}
+.studio:hover .bgimg{transform:scale(1.04)}
+.studio::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(10,10,10,.78) 0%,rgba(10,10,10,0) 26%,rgba(10,10,10,0) 40%,rgba(10,10,10,.92) 85%)}
+.studio .city{font-family:var(--f-serif);font-size:clamp(48px,5vw,76px);line-height:.95}
+.studio p{color:var(--body);font-weight:300;margin-top:12px;max-width:28em}
+.studio .tag{position:absolute;top:28px;left:36px}
+.studio .coords{position:absolute;top:28px;right:36px;font-size:11.5px;letter-spacing:.16em;color:var(--muted)}
+.remote{grid-column:1/-1;display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap;padding:32px 36px;border:1px solid var(--line);background:var(--bg-2)}
+.remote h3{font-size:clamp(28px,2.8vw,38px);line-height:1.05}
+.remote p{color:var(--body);font-weight:300;margin-top:6px}
+
+/* what to expect */
+.expect{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid var(--line)}
+.expect div{padding:32px 28px 0 0;border-right:1px solid var(--line);padding-left:0}
+.expect div+div{padding-left:28px}
+.expect div:last-child{border-right:0}
+.expect h3{font-size:26px;line-height:1.1;margin-top:14px}
+.expect p{color:var(--body);font-weight:300;font-size:15px;margin-top:10px}
+
+/* Q&A */
+.qa{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:24px 64px;align-items:start}
+.qa-h h2{font-size:clamp(40px,5vw,72px);line-height:1;margin-top:18px}
+.qa-h h2 em{font-style:italic;color:var(--gold)}
+.qa-h p{color:var(--body);font-weight:300;font-size:17px;margin-top:18px;max-width:22em}
+.qa-h a{color:var(--ink);text-underline-offset:4px}
+.qa-list{border-top:1px solid var(--line)}
+.qa-list details{border-bottom:1px solid var(--line)}
+.qa-list summary{list-style:none;display:flex;justify-content:space-between;align-items:center;gap:24px;cursor:pointer;padding:26px 0;font-family:var(--f-serif);font-size:clamp(22px,2vw,27px);line-height:1.2}
+.qa-list summary::-webkit-details-marker{display:none}
+.qa-list summary::after{content:"";flex:none;width:12px;height:12px;border-right:1.5px solid var(--gold);border-bottom:1.5px solid var(--gold);transform:rotate(45deg) translate(-3px,-3px);transition:transform .25s ease}
+.qa-list details[open] summary::after{transform:rotate(225deg) translate(-3px,-3px)}
+.qa-list summary:hover{color:var(--gold)}
+.qa-list details p{color:var(--body);font-weight:300;font-size:16px;max-width:40em;padding:0 40px 28px 0}
+
+/* upcoming topics: a horizontal rail of tall cards */
+.tp-head{display:flex;justify-content:space-between;align-items:flex-end;gap:20px 24px;flex-wrap:wrap;margin:-24px 0 28px}
+.tp-head p{color:var(--muted);font-size:14px;margin-top:14px}
+.arrows{display:flex;gap:8px}
+.arw{width:48px;height:48px;display:grid;place-items:center;background:transparent;border:1px solid var(--line-2);color:var(--ink);cursor:pointer;transition:border-color .2s ease,background .2s ease,opacity .2s ease}
+.arw svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.6}
+.arw:hover{border-color:var(--ink)}
+.arw:disabled{opacity:.3;cursor:default;border-color:var(--line-2)}
+.rail{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;overscroll-behavior-x:contain;margin-right:calc(50% - 50vw);padding-right:max(24px,calc(50vw - 50%))}
+.rail::-webkit-scrollbar{display:none}
+.tp{position:relative;flex:0 0 clamp(290px,28vw,400px);aspect-ratio:3/4.4;scroll-snap-align:start;overflow:hidden;isolation:isolate;display:flex;flex-direction:column;justify-content:space-between;padding:26px 26px 30px;background:#0B0B0B;transition:opacity .5s ease}
+.tp-img{position:absolute;inset:0;z-index:-3;background:var(--img) var(--pos,center)/cover no-repeat;filter:grayscale(.55) contrast(1.08) brightness(.62);transform:scale(1.06);transition:transform 6s cubic-bezier(.2,.7,.2,1),filter 1.2s ease}
+.tp::before{content:"";position:absolute;inset:0;z-index:-2;background:var(--tint);mix-blend-mode:color;opacity:.42;transition:opacity 1.2s ease}
+.tp::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(6,6,6,.7) 0%,rgba(6,6,6,.05) 26%,rgba(6,6,6,.15) 48%,rgba(6,6,6,.92) 82%,#060606 100%),radial-gradient(120% 70% at 50% 50%,transparent 55%,rgba(0,0,0,.55) 100%)}
+.tp:hover .tp-img{transform:scale(1.14);filter:grayscale(.1) contrast(1.05) brightness(.7)}
+.tp:hover::before{opacity:.25}
+.tp-grain{position:absolute;inset:0;z-index:-1;opacity:.18;mix-blend-mode:overlay;pointer-events:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+.tp-k{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.tp-k .n{font-size:11.5px;letter-spacing:.16em;color:rgba(243,239,231,.7)}
+.tp h3{font-size:clamp(28px,2.4vw,36px);line-height:1.08}
+.tp-tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:16px}
+.tp-tags span{font-size:10.5px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:rgba(243,239,231,.72);border:1px solid rgba(243,239,231,.22);padding:4px 8px}
+.tp-line{display:block;width:36px;height:1px;background:var(--gold);margin-bottom:20px}
+.tp.hide{display:none}
+.tp.in{animation:tpIn .7s cubic-bezier(.2,.8,.2,1) both}
+@keyframes tpIn{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.tp-img{transition:none}.tp.in{animation:none}}
+.filters{display:flex;flex-wrap:wrap;gap:8px}
+.filters button{background:transparent;border:1px solid var(--line-2);color:var(--body);font:inherit;font-size:11.5px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;padding:10px 14px;cursor:pointer;transition:border-color .2s ease,color .2s ease,background .2s ease}
+.filters button span{color:var(--soft);margin-left:6px;letter-spacing:.06em}
+.filters button:hover{border-color:var(--ink);color:var(--ink)}
+.filters button[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.filters button[aria-pressed="true"] span{color:rgba(10,10,10,.55)}
+.credits{border-top:1px solid var(--line)}
+.credits summary{cursor:pointer;list-style:none;padding:18px 0;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--soft)}
+.credits summary::-webkit-details-marker{display:none}
+.credits summary:hover{color:var(--muted)}
+.credits ul{list-style:none;margin:0;padding:0 0 24px;columns:2 360px;column-gap:40px;font-size:12px;color:var(--soft);line-height:1.5}
+.credits li{break-inside:avoid;padding:3px 0}
+.credits a{color:var(--muted)}
+.topics-foot{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;margin-top:32px;color:var(--muted);font-size:14px}
+
+/* invitation */
+.invite{margin-top:140px;position:relative;isolation:isolate;overflow:hidden;padding:120px 0;border-top:1px solid var(--line);text-align:center}
+.invite::before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(50% 70% at 50% 100%,rgba(217,178,106,.14),transparent 70%)}
+.invite h2{font-size:clamp(44px,6vw,92px);line-height:.98;max-width:12em;margin:20px auto 0}
+.invite h2 em{font-style:italic;color:var(--gold)}
+.invite p{color:var(--body);font-weight:300;font-size:18px;max-width:34em;margin:24px auto 0}
+.invite .ctas{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:40px}
+footer{border-top:1px solid var(--line)}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding-block:28px 36px;font-size:12.5px;color:var(--soft);letter-spacing:.04em}
+footer a{color:var(--muted);text-decoration:none}
+footer a:hover{color:var(--ink)}
+
+
+@media (max-width:1020px){
+.qa{grid-template-columns:1fr}
+.nav{display:none}
+.top .wrap{justify-content:space-between}
+.sec-head{grid-template-columns:1fr}
+.guests{grid-template-columns:repeat(4,minmax(0,1fr))}
+.convos{grid-template-columns:1fr 1fr}
+.expect{grid-template-columns:1fr 1fr}
+.expect div{border-right:0;padding-left:0!important;padding-bottom:28px}
+}
+@media (max-width:640px){
+.tp{flex-basis:78vw}
+.tp-head .arrows{display:none}
+.sec{padding-top:84px}
+.stats{grid-template-columns:1fr 1fr}
+.guests{grid-template-columns:repeat(3,minmax(0,1fr))}
+.g .cap{padding:28px 8px 8px}.g .cap b{font-size:15px}.g .cap small{display:none}
+
+.convos,.studios,.expect{grid-template-columns:1fr}
+.studio{min-height:400px;padding:26px}
+.studio .tag{left:26px}.studio .coords{right:26px}
+.remote{padding:26px}
+.top .btn{display:none}
+.invite{margin-top:96px;padding:84px 0}
+}
+</style>
+</head>
+<body>
+
+<header class="top" id="top-bar"><div class="wrap">
+<a class="brand" href="#top">HeadOn <i>Debates</i></a>
+<nav class="nav" aria-label="Sections">
+<a href="#guests">Guests</a>
+<a href="#conversations">Debates</a>
+<a href="#studios">Studios</a>
+<a href="#topics">Topics</a>
+<a href="#qa">Q&amp;A</a>
+</nav>
+<a class="btn line mailto" href="#">Get in touch</a>
+</div></header>
+
+<main id="top">
+<section class="hero" aria-labelledby="h1">
+<div class="hero-wall" id="hero-wall" aria-hidden="true"></div>
+<div class="wrap">
+<span class="eyebrow">Israel and Palestine · In debate</span>
+<!-- PLACEHOLDER: headline and lede -->
+<h1 id="h1">Israel and Palestine, <em>argued in full.</em></h1>
+<p class="lede">HeadOn Debates brings leading voices on Israel and Palestine face to face with their most serious counterparts, for rigorous, long-form debate. Recorded in Tel Aviv, in New York, or remotely.</p>
+<div class="ctas"><a class="btn solid mailto" href="#">Get in touch</a><a class="btn line" href="#guests">Past guests</a></div>
+<div class="stats">
+<div><b id="stat-guests">100+</b><span>Guests so far</span></div>
+<div><b>2</b><span>Studios</span></div>
+<div><b>Tel Aviv</b><span>&amp; New York</span></div>
+<div><b>Anywhere</b><span>Remote, in studio quality</span></div>
+</div>
+</div>
+</section>
+
+
+<section class="sec wrap" id="guests" aria-labelledby="gu-h">
+<div class="sec-head">
+<div><span class="eyebrow">Guests</span><h2 id="gu-h">More than one hundred <em>guests to date.</em></h2></div>
+<p>Journalists, scholars, former officials, activists and public figures, across the full range of views.</p>
+</div>
+<div class="guests" id="guest-grid"></div>
+<div class="guests-foot"><p id="guest-count"></p><a class="btn line" href="#" id="all-btn">See every guest</a></div>
+<div class="names" id="names" hidden><ul id="name-list"></ul></div>
+</section>
+
+<section class="sec wrap" id="conversations" aria-labelledby="cv-h">
+<div class="sec-head">
+<div><span class="eyebrow">Selected debates</span><h2 id="cv-h">From <em>the archive.</em></h2></div>
+<p>A sense of the format, the pace and the standard of argument.</p>
+</div>
+<div class="convos" id="convos"></div>
+</section>
+
+<section class="sec wrap" id="studios" aria-labelledby="st-h">
+<div class="sec-head">
+<div><span class="eyebrow">Studios</span><h2 id="st-h">Tel Aviv, New York, <em>or remotely.</em></h2></div>
+<p>We host guests in person at either studio, or record remotely to the same standard.</p>
+</div>
+<div class="studios">
+<!-- Studio photos: img/studios/. The Tel Aviv shot is cropped to remove a TV showing another show's logo; the New York one is cropped to remove a listing watermark. -->
+<article class="studio" style="--tint:rgba(217,178,106,.22);--img:url(img/studios/tel-aviv.jpg);--pos:50% 62%"><div class="bgimg"></div><span class="eyebrow tag">Studio I</span><span class="coords">32.08° N · 34.78° E</span><h3 class="city">Tel Aviv</h3><p>Our principal studio, built for two guests and a moderator in the same room.</p></article>
+<article class="studio" style="--tint:rgba(120,140,200,.22);--img:url(img/studios/new-york.jpg);--pos:50% 55%"><div class="bgimg"></div><span class="eyebrow tag">Studio II</span><span class="coords">40.71° N · 74.01° W</span><h3 class="city">New York</h3><p>Our New York studio, for guests based in or travelling through North America.</p></article>
+<div class="remote"><div><span class="eyebrow">Remote</span><h3 style="margin-top:12px">Unable to travel? We record remotely.</h3><p>Our production team manages the setup end to end, so the result matches the studio.</p></div><a class="btn line mailto" href="#">Arrange a remote debate</a></div>
+</div>
+</section>
+
+<section class="sec wrap" id="expect" aria-labelledby="ex-h">
+<div class="sec-head">
+<div><span class="eyebrow">Practicalities</span><h2 id="ex-h">For our <em>guests.</em></h2></div>
+<p>What we take care of, from first contact to publication.</p>
+</div>
+<!-- PLACEHOLDER: confirm each of these -->
+<div class="expect">
+<div ><span class="eyebrow">Before</span><h3>A full briefing</h3><p>Your counterpart, the scope of the debate and how it will run, well in advance.</p></div>
+<div ><span class="eyebrow">Scheduling</span><h3>Around your diary</h3><p>We work to your calendar and travel, in either studio or remotely.</p></div>
+<div ><span class="eyebrow">On the day</span><h3>Full production</h3><p>Professional cameras, sound and an experienced moderator. Nothing for you to arrange.</p></div>
+<div ><span class="eyebrow">After</span><h3>Published in full</h3><p>The complete debate, along with edited clips for your own channels.</p></div>
+</div>
+</section>
+
+<section class="sec wrap" id="topics" aria-labelledby="tp-h">
+<div class="sec-head">
+<div><span class="eyebrow">Upcoming topics</span><h2 id="tp-h">Questions we're <em>taking on next.</em></h2></div>
+<p>Each one needs two people who can argue it seriously. If you have a view on one of these, we'd like to hear it.</p>
+</div>
+<!-- Topics are rendered from TOPICS in the script below. PLACEHOLDER: confirm the list. -->
+<div class="tp-head"><div><div class="filters" id="tp-filters" role="group" aria-label="Filter topics by theme"></div><p id="tp-count"></p></div><div class="arrows"><button class="arw" type="button" id="tp-prev" aria-label="Previous topics"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><button class="arw" type="button" id="tp-next" aria-label="Next topics"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div></div>
+<div class="rail" id="topic-grid" tabindex="0" aria-label="Upcoming topics"></div>
+<div class="topics-foot"><p>Have a question that belongs here?</p><a class="btn line mailto" href="#" data-subject="HeadOn Debates: a topic">Suggest a topic</a></div>
+</section>
+
+<section class="sec wrap" id="qa" aria-labelledby="qa-h">
+<!-- PLACEHOLDER: confirm every answer, especially length, travel and where debates are published -->
+<div class="qa">
+<div class="qa-h"><span class="eyebrow">Q&amp;A</span><h2 id="qa-h">Questions <em>guests ask.</em></h2><p>Anything not covered here, <a class="mailto" href="#">write to us</a>.</p></div>
+<div class="qa-list">
+<details><summary>Who would I be debating?</summary><p>Our team works hard to find pairings that make for a great conversation: someone with real standing, a genuinely different view, and the ability to engage with yours. We propose a counterpart and discuss it with you before anything is agreed.</p></details>
+<details><summary>Does HeadOn take a side?</summary><p>No. The format gives both guests equal time, and the moderator's role is to press both sides with the same rigour.</p></details>
+<details><summary>How long is a debate?</summary><p>Typically around ninety minutes of recording, with time beforehand to settle in with the moderator and the production team.</p></details>
+<details><summary>Will I see the questions in advance?</summary><p>You'll know the scope and the main themes well in advance. The exchange itself is unscripted.</p></details>
+<details><summary>Is the debate edited?</summary><p>The full debate is published as recorded. Shorter clips are drawn from it afterwards, and we share them with you for your own channels.</p></details>
+<details><summary>Where is it published?</summary><p>On HeadOn's channels, in full, with clips for social media. We'll share the release date with you ahead of time.</p></details>
+<details><summary>What if I can't travel to Tel Aviv or New York?</summary><p>We record remotely. Our production team handles the setup with you in advance, so the result matches the studio.</p></details>
+<details><summary>Do you cover travel?</summary><p>We cover the full production, but we don't cover travel. If getting to Tel Aviv or New York isn't practical, we record remotely instead.</p></details>
+</div>
+</div>
+</section>
+
+<section class="invite" aria-labelledby="in-h">
+<div class="wrap">
+<span class="eyebrow">An invitation</span>
+<h2 id="in-h">We would welcome <em>your voice in this debate.</em></h2>
+<p>To discuss dates, format or a possible counterpart, reply to the message that brought you here or write to us directly.</p>
+<div class="ctas"><a class="btn solid mailto" href="#" data-subject="HeadOn Debates">Get in touch</a></div>
+</div>
+</section>
+</main>
+
+<footer><div class="wrap"><span>© 2026 HeadOn · Deep Matters Inc.</span><span><a class="mailto" href="#" id="foot-mail"></a></span></div><div class="wrap"><details class="credits"><summary>Photo credits</summary><ul id="credit-list"></ul></details></div></footer>
+
+<script src="guests.js"></script>
+<script>
+// ---------- Edit here ----------
+// PLACEHOLDER: the address invitees should write to.
+const CONTACT = "debates@headon.example";
+
+// Every past guest comes from guests.js (name, img in img/guests/, ep, series, url).
+// Its order is the order on the page: the first 18 with a photo fill the portrait grid.
+const GUESTS = window.GUESTS || [];
+
+// Debates to feature, by guest name. The link is taken from the first guest's episode.
+const CONVERSATIONS = [
+  {a:"Noam Chomsky",  b:"Rudy Rochman",   title:"Israel and Palestine"},
+  {a:"Peter Beinart", b:"Yehuda HaKohen", title:"Israel and Palestine"},
+  {a:"Kenneth Stern", b:"Derek Penslar",  title:"Defining antisemitism: IHRA and the JDA"},
+];
+// ---------- End of edit here ----------
+
+const $ = id => document.getElementById(id);
+const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const pic = f => !f ? null : /^https?:/.test(f) ? f : "img/guests/" + f;
+const initials = n => n.split(/\s+/).filter(Boolean).slice(0,2).map(w => w[0]).join("").toUpperCase();
+const face = g => `<div class="face">${pic(g.img) ? `<img src="${pic(g.img)}" alt="${esc(g.name)}" loading="lazy">` : `<div class="ph"><span>${esc(initials(g.name))}</span></div>`}</div>`;
+
+document.querySelectorAll(".mailto").forEach(a => { a.href = `mailto:${CONTACT}` + (a.dataset.subject ? `?subject=${encodeURIComponent(a.dataset.subject)}` : ""); });
+$("foot-mail").textContent = CONTACT;
+
+const count = GUESTS.length;
+const withPhoto = GUESTS.filter(g => g.img);
+const byName = n => GUESTS.find(g => g.name === n);
+$("stat-guests").textContent = (count >= 100 ? Math.floor(count/10)*10 : count) + "+";
+$("guest-count").textContent = `${count} guests so far`;
+
+// Hero backdrop: a quiet wall of faces.
+// Hero backdrop: rows of faces drifting slowly, alternate rows in opposite directions.
+// Each row holds its set twice so the loop is seamless.
+const onWall = withPhoto.filter(g => g.wall !== false); // clean portraits only (see build-guests.py)
+const ROWS = 5, PER_ROW = 14;
+$("hero-wall").innerHTML = Array.from({length:ROWS}, (_, r) => {
+  const set = Array.from({length:PER_ROW}, (_, i) => onWall[(r * PER_ROW + i) % onWall.length]);
+  return `<div class="wall-row" style="--dur:${1240 + r * 120}s">${[...set, ...set].map(face).join("")}</div>`;
+}).join("");
+
+// Portrait grid.
+$("guest-grid").innerHTML = withPhoto.slice(0, 18).map(g =>
+  `<a class="g" href="${esc(g.url)}" target="_blank" rel="noopener">${face(g)}<div class="cap"><b>${esc(g.name)}</b><small>Watch the debate ↗</small></div></a>`).join("");
+
+// Full list, alphabetical by surname.
+const surname = n => n.trim().split(/\s+/).slice(-1)[0];
+$("name-list").innerHTML = [...GUESTS].sort((x,y) => surname(x.name).localeCompare(surname(y.name)))
+  .map(g => `<li><a href="${esc(g.url)}" target="_blank" rel="noopener">${esc(g.name)}</a></li>`).join("");
+$("all-btn").addEventListener("click", e => {
+  e.preventDefault();
+  const n = $("names"); n.hidden = !n.hidden;
+  e.currentTarget.textContent = n.hidden ? "See every guest" : "Hide the list";
+});
+
+// Upcoming debate questions. img is a file in img/topics/ (credits in TOPIC_CREDITS); tags drive the filters.
+const TOPICS = [
+  {area:"Gaza",          img:"gaza",         tags:["Statehood","War & security"],      q:"Who should govern Gaza the day after the war?"},
+  {area:"Diplomacy",     img:"twostate",     tags:["Statehood"],                       q:"Is the two-state solution still achievable, or already gone?"},
+  {area:"Futures",       img:"onestate",     tags:["Statehood"],                       q:"Could one democratic state for Israelis and Palestinians work?"},
+  {area:"West Bank",     img:"settlements",  tags:["Statehood","Law & rights"],        q:"Have the settlements made a Palestinian state impossible?"},
+  {area:"Law",           img:"law",          tags:["Law & rights","War & security"],   q:"Does the war in Gaza meet the legal definition of genocide?"},
+  {area:"History",       img:"history",      tags:["History"],                         q:"Is Zionism a form of settler colonialism?"},
+  {area:"Refugees",      img:"return",       tags:["History","Law & rights"],          q:"What should the right of return mean in a final agreement?"},
+  {area:"Aid",           img:"unrwa",        tags:["Region & policy"],                 q:"Should UNRWA be reformed, replaced, or shut down?"},
+  {area:"Security",      img:"hamas",        tags:["War & security"],                  q:"Can Hamas ever be a partner in negotiations?"},
+  {area:"Region",        img:"saudi",        tags:["Region & policy"],                 q:"Would Saudi normalisation help the Palestinians, or sideline them?"},
+  {area:"Antisemitism",  img:"antisemitism", tags:["Diaspora & media"],                q:"Where does criticism of Israel end and antisemitism begin?"},
+  {area:"Activism",      img:"bds",          tags:["Diaspora & media"],                q:"Does BDS advance Palestinian rights, or set them back?"},
+  {area:"Campus",        img:"campus",       tags:["Diaspora & media"],                q:"Have universities failed Jewish and Palestinian students alike?"},
+  {area:"Media",         img:"media",        tags:["Diaspora & media"],                q:"Has Western coverage of the war been fair, and to whom?"},
+  {area:"Jerusalem",     img:"jerusalem",    tags:["Statehood","History"],             q:"Can Jerusalem be the capital of two states?"},
+  {area:"United States", img:"usaid",        tags:["Region & policy","War & security"],q:"Should US military aid to Israel come with conditions?"},
+];
+// Wikimedia Commons sources for img/topics/ (required attribution).
+const TOPIC_CREDITS = {"gaza": {"title": "Gaza port.jpg", "page": "https://commons.wikimedia.org/wiki/File:Gaza_port.jpg", "artist": "Ramez Habboub", "license": "CC BY-SA 3.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"}, "twostate": {"title": "Palestinian boy with Israeli separation barrier at Bethlehem.jpg", "page": "https://commons.wikimedia.org/wiki/File:Palestinian_boy_with_Israeli_separation_barrier_at_Bethlehem.jpg", "artist": "Daniel Case", "license": "CC BY-SA 3.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"}, "onestate": {"title": "Aerial view of Acre 1.jpg", "page": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Acre_1.jpg", "artist": "israeltourism from Israel", "license": "CC BY-SA 2.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"}, "settlements": {"title": "Maale Adumim 05 13-03-18 10-05.jpg", "page": "https://commons.wikimedia.org/wiki/File:Maale_Adumim_05_13-03-18_10-05.jpg", "artist": "B1408", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"}, "law": {"title": "Friedenspalast Den Haag.jpg", "page": "https://commons.wikimedia.org/wiki/File:Friedenspalast_Den_Haag.jpg", "artist": "Thomas Wolf, www.foto-tw.de", "license": "CC BY-SA 3.0 de", "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"}, "history": {"title": "144584 tel aviv - 1920s-1930s PikiWiki Israel.jpg", "page": "https://commons.wikimedia.org/wiki/File:144584_tel_aviv_-_1920s-1930s_PikiWiki_Israel.jpg", "artist": "Unknown", "license": "Public domain", "licenseUrl": ""}, "return": {"title": "Aida Camp 005.jpeg", "page": "https://commons.wikimedia.org/wiki/File:Aida_Camp_005.jpeg", "artist": "Kyle Taylor from London, 84 Countries", "license": "CC BY 2.0", "licenseUrl": "https://creativecommons.org/licenses/by/2.0"}, "unrwa": {"title": "UNRWA Jerusalem.jpg", "page": "https://commons.wikimedia.org/wiki/File:UNRWA_Jerusalem.jpg", "artist": "rusticus80", "license": "CC BY-SA 2.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"}, "hamas": {"title": "Erez crossing - view from kibbutz Erez.JPG", "page": "https://commons.wikimedia.org/wiki/File:Erez_crossing_-_view_from_kibbutz_Erez.JPG", "artist": "Avi1111 dr. avishai teicher", "license": "CC BY-SA 3.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"}, "saudi": {"title": "Riyadh North Skyline .jpg", "page": "https://commons.wikimedia.org/wiki/File:Riyadh_North_Skyline_.jpg", "artist": "B.alotaby", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"}, "antisemitism": {"title": "Neue Synagoge (Berlin), Kuppel, 140525, ako.jpg", "page": "https://commons.wikimedia.org/wiki/File:Neue_Synagoge_(Berlin),_Kuppel,_140525,_ako.jpg", "artist": "Ansgar Koreng", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"}, "bds": {"title": "CAF - Israel boycott.jpg", "page": "https://commons.wikimedia.org/wiki/File:CAF_-_Israel_boycott.jpg", "artist": "Iñaki LL", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"}, "campus": {"title": "Columbia University New York November 2016 002.jpg", "page": "https://commons.wikimedia.org/wiki/File:Columbia_University_New_York_November_2016_002.jpg", "artist": "King of Hearts", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"}, "media": {"title": "IL CH1 News Studio JLM 24.jpg", "page": "https://commons.wikimedia.org/wiki/File:IL_CH1_News_Studio_JLM_24.jpg", "artist": "TaBaZzz", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"}, "jerusalem": {"title": "Dome of the Rock and Golden Gate from the Mount of Olives 1.jpg", "page": "https://commons.wikimedia.org/wiki/File:Dome_of_the_Rock_and_Golden_Gate_from_the_Mount_of_Olives_1.jpg", "artist": "Databases", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"}, "usaid": {"title": "United States Capitol - west front.jpg", "page": "https://commons.wikimedia.org/wiki/File:United_States_Capitol_-_west_front.jpg", "artist": "Architect of the Capitol", "license": "Public domain", "licenseUrl": ""}};
+const TINTS = ["#D9B26A","#6F8FD0","#C06A5E","#5FA89C","#9A7CC6"];
+$("topic-grid").innerHTML = TOPICS.map((t, i) => {
+  const n = String(i + 1).padStart(2, "0");
+  return `<article class="tp" data-tags="${esc(t.tags.join("|"))}" style="--img:url(img/topics/${t.img}.jpg);--tint:${TINTS[i % TINTS.length]}"><div class="tp-img"></div><span class="tp-grain"></span><div class="tp-k"><span class="eyebrow">${esc(t.area)}</span><span class="n">${n}</span></div><div><span class="tp-line"></span><h3>${esc(t.q)}</h3><div class="tp-tags">${t.tags.map(x => `<span>${esc(x)}</span>`).join("")}</div></div></article>`;
+}).join("");
+const rail = $("topic-grid");
+const THEMES = [...new Set(TOPICS.flatMap(t => t.tags))];
+$("tp-filters").innerHTML = ["All", ...THEMES].map(th =>
+  `<button type="button" data-theme="${esc(th)}" aria-pressed="${th === "All"}">${esc(th)}<span>${th === "All" ? TOPICS.length : TOPICS.filter(t => t.tags.includes(th)).length}</span></button>`).join("");
+function showTheme(th){
+  let shown = 0;
+  rail.querySelectorAll(".tp").forEach(c => {
+    const on = th === "All" || c.dataset.tags.split("|").includes(th);
+    c.classList.toggle("hide", !on); c.classList.remove("in");
+    if (on){ void c.offsetWidth; c.style.animationDelay = (shown * 60) + "ms"; c.classList.add("in"); shown++; }
+  });
+  $("tp-filters").querySelectorAll("button").forEach(b => b.setAttribute("aria-pressed", b.dataset.theme === th));
+  $("tp-count").textContent = th === "All" ? `${TOPICS.length} questions in development` : `${shown} of ${TOPICS.length} questions · ${th}`;
+  rail.scrollTo({left:0}); railEnds();
+}
+$("tp-filters").addEventListener("click", e => { const b = e.target.closest("button"); if (b) showTheme(b.dataset.theme); });
+const step = () => (rail.querySelector(".tp:not(.hide)")?.getBoundingClientRect().width || 300) + 14;
+$("tp-prev").addEventListener("click", () => rail.scrollBy({left:-step(), behavior:"smooth"}));
+$("tp-next").addEventListener("click", () => rail.scrollBy({left:step(), behavior:"smooth"}));
+function railEnds(){ $("tp-prev").disabled = rail.scrollLeft < 4; $("tp-next").disabled = rail.scrollLeft + rail.clientWidth >= rail.scrollWidth - 4; }
+rail.addEventListener("scroll", railEnds, {passive:true}); addEventListener("resize", railEnds);
+$("tp-count").textContent = `${TOPICS.length} questions in development`; railEnds();
+$("credit-list").innerHTML = TOPICS.map(t => { const c = TOPIC_CREDITS[t.img]; return c ? `<li>${esc(t.area)}: <a href="${esc(c.page)}" target="_blank" rel="noopener">${esc(c.title)}</a>, ${esc(c.artist)}, ${c.licenseUrl ? `<a href="${esc(c.licenseUrl)}" target="_blank" rel="noopener">${esc(c.license)}</a>` : esc(c.license)}</li>` : ""; }).join("");
+
+// Featured conversations.
+const PLAY = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg>';
+$("convos").innerHTML = CONVERSATIONS.map(c => {
+  const a = byName(c.a), b = byName(c.b);
+  if (!a || !b) return "";
+  return `<a class="cv" href="${esc(a.url)}" target="_blank" rel="noopener"><div class="cv-pair">${face(a)}${face(b)}<span class="cv-play">${PLAY}</span></div><span class="cv-meta">Watch the debate</span><h3>${esc(a.name)} <i style="color:var(--gold)">&amp;</i> ${esc(b.name)}</h3><p>${esc(c.title)}</p></a>`;
+}).join("");
+
+// ---------- Motion ----------
+// Grid: one portrait at a time is highlighted (colour, slight enlarge, name). Off for reduced-motion users.
+const calm = matchMedia("(prefers-reduced-motion: reduce)").matches;
+let gridVisible = false;
+new IntersectionObserver(([e]) => gridVisible = e.isIntersecting).observe($("guest-grid"));
+let gridHover = false, lit = null, lastLit = -1;
+$("guest-grid").addEventListener("mouseenter", () => { gridHover = true; lit?.classList.remove("lit"); });
+$("guest-grid").addEventListener("mouseleave", () => gridHover = false);
+function lightOne(){
+  lit?.classList.remove("lit"); lit = null;
+  if (!gridVisible || gridHover || document.hidden) return;
+  const cells = [...$("guest-grid").children];
+  let i; do { i = Math.floor(Math.random() * cells.length); } while (cells.length > 1 && i === lastLit);
+  lastLit = i; lit = cells[i]; lit.classList.add("lit");
+}
+
+if (!calm){
+  setInterval(lightOne, 2600);
+}
+
+// Top bar turns solid once you scroll; nav tracks the section in view.
+const bar = $("top-bar");
+const links = [...document.querySelectorAll(".nav a")];
+const targets = links.map(a => document.querySelector(a.getAttribute("href")));
+const onScroll = () => {
+  bar.classList.toggle("solid", scrollY > 40);
+  const y = scrollY + 160; let on = -1;
+  targets.forEach((t,i) => { if (t.getBoundingClientRect().top + scrollY <= y) on = i; });
+  links.forEach((a,i) => a.setAttribute("aria-current", i === on ? "true" : "false"));
+};
+addEventListener("scroll", onScroll, {passive:true}); onScroll();
+</script>
+</body>
+</html>
